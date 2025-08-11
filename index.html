@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reporte Serenity BDD</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; color: #1f2937; }
+    header { padding: 16px 20px; background: #111827; color: #fff; }
+    header h1 { margin: 0; font-size: 18px; font-weight: 600; }
+    main { padding: 16px 20px; }
+    .actions { margin: 8px 0 16px; }
+    .btn { display: inline-block; padding: 10px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+    .btn-primary { background: #2563eb; color: #fff; }
+    .note { background: #f3f4f6; border: 1px solid #e5e7eb; padding: 12px; border-radius: 8px; }
+    iframe { width: 100%; height: calc(100vh - 180px); border: 1px solid #e5e7eb; border-radius: 8px; }
+    footer { padding: 12px 20px; color: #6b7280; font-size: 12px; }
+    code { background: #111827; color: #f9fafb; padding: 2px 6px; border-radius: 6px; }
+  </style>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+</head>
+<body>
+  <header>
+    <h1>Reporte Serenity BDD — Datepicker</h1>
+  </header>
+  <main>
+    <div class="actions">
+      <a class="btn btn-primary" href="./target/site/serenity/index.html" target="_blank" rel="noopener">Abrir reporte en nueva pestaña</a>
+    </div>
+    <div class="note">
+      <p>
+        Para generar este reporte, ejecuta: <code>mvn verify</code>.<br />
+        El reporte se produce en <code>target/site/serenity/index.html</code> y se muestra debajo en un iframe.
+      </p>
+    </div>
+
+    <iframe src="./target/site/serenity/index.html" title="Reporte Serenity BDD"></iframe>
+  </main>
+  <footer>
+    <p>
+      Sugerencia: Si el iframe aparece en blanco, ejecuta las pruebas con <code>mvn verify</code> para generar el reporte.
+    </p>
+  </footer>
+</body>
+</html>
+
+
+
